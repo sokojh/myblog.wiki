@@ -11,7 +11,7 @@
 - style : 코드 의미에 영향을 주지 않는 변경 사항을 추가할 때 사용합니다. (eslint 포매팅 수정, white space, formatting, colons)
 - wip(Work in process) : develop branch 가 자신보다 앞서 있을 경우, 현 작업 브랜치에 merge 할 때 사용합니다.
 
-#How to Commit
+# How to Commit
 
 - '[#issue_number]{type}: {commit 내용}'의 형태로 라인을 작성합니다.
 - commit 내용은 한글, 영어의 제한 없이 자유롭게 작성할 수 있습니다.
